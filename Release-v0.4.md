@@ -33,4 +33,6 @@ Added selected files from [Kaggle us-license-plates](https://www.kaggle.com/tolg
 
 Plus a lot of labeled images from my cameras and more debugging info from the last training run to better illustrate where the strengths and weaknesses of the model are.
 
+Moved image and map files to [Kaggle](https://www.kaggle.com/avatar42/rmrr-model) as the dataset became too large for github
+
 
